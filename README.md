@@ -1,33 +1,35 @@
-ssdtPRGen.sh
+# tuninger
+
+tuninger
 ============
 
-You can download the latest Beta of ssdtPRGen.sh by entering the following command in a terminal window:
+You can download the latest Beta of tuninger by entering the following command in a terminal window:
 
 ``` sh
-curl -o ~/ssdtPRGen.sh https://raw.githubusercontent.com/Piker-Alpha/ssdtPRGen.sh/Beta/ssdtPRGen.sh
+curl -o ~/tuninger https://raw.githubusercontent.com/Piker-Alpha/tuninger/Beta/tuninger
 ```
 
 You can verify the size of the downloaded file with:
 
 ``` sh
-wc -c ssdtPRGen.sh
+wc -c tuninger
 ```
 
-That should match with what you see [here] (https://github.com/Piker-Alpha/ssdtPRGen.sh/blob/Beta/ssdtPRGen.sh). Right now that is 142KB. A failed download is usually much smaller (like 447 bytes or so).
+That should match with what you see [here] (https://github.com/Piker-Alpha/tuninger/blob/Beta/tuninger). Right now that is 142KB. A failed download is usually much smaller (like 447 bytes or so).
 
 
-This will download ssdtPRGen.sh to your home directory (~) and the next step is to change the permissions of the file (add +x) so that it can be run.
+This will download tuninger to your home directory (~) and the next step is to change the permissions of the file (add +x) so that it can be run.
  
 ``` sh
-chmod +x ~/ssdtPRGen.sh
+chmod +x ~/tuninger
 ```
 
-Note: ssdtPRGen.sh v15.1 and greater require a working Internet connection so that it can download configuration data and command line tools. You can also download a complete zip archive by entering the following commands in a terminal window:
+Note: tuninger v15.1 and greater require a working Internet connection so that it can download configuration data and command line tools. You can also download a complete zip archive by entering the following commands in a terminal window:
 
 ``` sh
-curl -o ~/Library/ssdtPRGen.zip https://codeload.github.com/Piker-Alpha/ssdtPRGen.sh/zip/Beta
+curl -o ~/Library/ssdtPRGen.zip https://codeload.github.com/Piker-Alpha/tuninger/zip/Beta
 unzip -qu ~/Library/ssdtPRGen.zip -d ~/Library/
-mv ~/Library/ssdtPRGen.sh-Beta ~/Library/ssdtPRGen
+mv ~/Library/tuninger-Beta ~/Library/ssdtPRGen
 rm ~/Library/ssdtPRGen.zip
 ```
 
@@ -36,9 +38,9 @@ Help Information
 ----------------
 
 ``` sh
-$ ~/ssdtPRGen.sh -h
+$ ~/tuninger -h
 
-Usage: ./ssdtPRGen.sh [-abcdefghiklmnoprsutwx]
+Usage: ./tuninger [-abcdefghiklmnoprsutwx]
        -acpi Processor name (example: CPU0, C000)
        -acpi Processor name (example: CPU0, C000)
        -bclk frequency (base clock frequency)
@@ -51,7 +53,7 @@ Usage: ./ssdtPRGen.sh [-abcdefghiklmnoprsutwx]
           3 = both
        -developer mode [0-1]
           0 = disabled – Use files from: /Users/[username]/Library/ssdtPRGen
-          1 = enabled  – Use files from: /Users/[username]/Projects/ssdtPRGen.sh
+          1 = enabled  – Use files from: /Users/[username]/Projects/tuninger
        -extract ACPI tables to [target path]
        -frequency (clock frequency)
        -help info (this)
@@ -107,14 +109,14 @@ The script was initially written for Intel Core processors and the processor dat
 Unknown CPU error
 -----------------
 
-The processor data for your processor may not (yet) be available, and this is – most likely – why you get the error. The other problem is a common user-error where people use the wrong processor label i.e. i76850k/i7-6850k instead of i7-6850K. If the latter is not the problem that you are facing, and you known that the data for a new processors is missing, then please open a [Github issue] (https://github.com/Piker-Alpha/ssdtPRGen.sh/issues/new) with the missing processor data (link to data). For older pre-Core I Intel processors see: ~/Library/Data/User Defined.cfg
+The processor data for your processor may not (yet) be available, and this is – most likely – why you get the error. The other problem is a common user-error where people use the wrong processor label i.e. i76850k/i7-6850k instead of i7-6850K. If the latter is not the problem that you are facing, and you known that the data for a new processors is missing, then please open a [Github issue] (https://github.com/Piker-Alpha/tuninger/issues/new) with the missing processor data (link to data). For older pre-Core I Intel processors see: ~/Library/Data/User Defined.cfg
 
 
 
 Bugs
 ----
 
-All bugs, so called 'issues', should be filed [here] (https://github.com/Piker-Alpha/ssdtPRGen.sh/issues). If the script fails to generate a SSDT then please attach the output of: ./ssdtPRGen.sh -d 2 and compressed: ~/Library/ssdtPRGen/ACPI folder. If you are using processor data from Data/User Defined.cfg then I also need to know what that data is. 
+All bugs, so called 'issues', should be filed [here] (https://github.com/Piker-Alpha/tuninger/issues). If the script fails to generate a SSDT then please attach the output of: ./tuninger -d 2 and compressed: ~/Library/ssdtPRGen/ACPI folder. If you are using processor data from Data/User Defined.cfg then I also need to know what that data is. 
 
 Please do **not** use my blog for this. Thank you!
 
